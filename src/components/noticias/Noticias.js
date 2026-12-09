@@ -23,11 +23,8 @@ import libro2 from "../../assets/libro2.jpeg";
 import diplomatura from "../../assets/diplomatura.jpeg";
 import presentacionLibro from "../../assets/IMG_0234.jpg";
 import asocacion from "../../assets/asociacion.jpeg";
-<<<<<<< HEAD
 import akada from "../../assets/akada.jpeg";
-=======
-import diploma from "../../assets/diplomainvitado.jpeg"
->>>>>>> a9488a2 (nueva noticia)
+import diploma from "../../assets/diplomainvitado.jpeg";
 
 import { Carousel } from "react-responsive-carousel";
 
@@ -236,8 +233,8 @@ export default function Noticias() {
       imagen: asocacion,
       id: 22,
     },
+
     {
-<<<<<<< HEAD
       titulo: "Jornada sobre IA y prueba en juicio",
       descripcion:
         "El Dr. Julián Farina Balbi ha sido invitado a disertar en la Jornada organizada por la Universidad Católica de La Plata y el Colegio de Magistrados y Funcionarios de Quilmes sobre un tema de suma actualidad: el impacto y uso probatorio de la IA.",
@@ -255,16 +252,15 @@ export default function Noticias() {
       fecha: "2026",
       imagen: akada,
       id: 24,
-=======
-      titulo:
-        "Diplomatura en Derecho Penal Internacional",
+    },
+    {
+      titulo: "Diplomatura en Derecho Penal Internacional",
       descripcion:
-        " Dr Julián farina balbi participó como profesor invitado de la 10ma. edición de la diplomatura en derecho penal internacional organizada por la ucalp.",
+        "Dr. Julián Farina Balbi participó como profesor invitado de la 10ma. edición de la diplomatura en derecho penal internacional organizada por la UCALP.",
       link: "",
       fecha: "26/11/2026",
       imagen: diploma,
-      id: 22,
->>>>>>> a9488a2 (nueva noticia)
+      id: 25,
     },
   ];
 

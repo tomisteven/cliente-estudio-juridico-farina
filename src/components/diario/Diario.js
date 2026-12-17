@@ -15,6 +15,7 @@ export default function Diario() {
         <meta name="description" content="Artículos y análisis sobre derecho penal, falsas denuncias, delitos sexuales y casos jurídicos relevantes en Argentina por el Dr. Julian Farina Balbi." />
         <link rel="canonical" href="https://www.estudiofarinabalbi.com/diario" />
         <meta property="og:title" content="Blog Jurídico - Artículos de Derecho Penal" />
+        <meta property="og:description" content="Artículos y análisis sobre derecho penal, falsas denuncias, delitos sexuales y casos jurídicos relevantes en Argentina por el Dr. Julian Farina Balbi." />
         <meta property="og:url" content="https://www.estudiofarinabalbi.com/diario" />
         <meta property="og:type" content="website" />
       </Helmet>

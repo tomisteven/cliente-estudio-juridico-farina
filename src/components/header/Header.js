@@ -31,7 +31,7 @@ export default function Header() {
                 <a href="#servicios">Servicios</a>
               </li>
               <li>
-                <a href="#estudio">Estudio</a>
+                <a href="/vista-inicial">Vista Inicial</a>
               </li>
 
               <li>

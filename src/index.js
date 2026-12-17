@@ -10,6 +10,7 @@ import { HelmetProvider } from "react-helmet-async";
 import Diario from "./components/diario/Diario";
 import Header from "./components/header/Header";
 import DiarioSlug from "./components/diario/DiarioSlug.js";
+import VistaInicial from "./components/vistaInicial/VistaInicial";
 
 const router = createBrowserRouter([
   {
@@ -23,7 +24,11 @@ const router = createBrowserRouter([
   {
     path: "/diario/:slug",
     element: <DiarioSlug />,
-  }
+  },
+  {
+    path: "/vista-inicial",
+    element: <VistaInicial />,
+  },
 ]);
 
 const root = ReactDOM.createRoot(document.getElementById("root"));

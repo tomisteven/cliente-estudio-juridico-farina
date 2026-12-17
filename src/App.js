@@ -25,7 +25,13 @@ function App() {
         <link rel="canonical" href="https://www.estudiofarinabalbi.com/" />
         <meta property="og:title" content="Abogado Penalista en La Plata | Dr. Julian Farina Balbi" />
         <meta property="og:url" content="https://www.estudiofarinabalbi.com/" />
-        <meta property="og:description" content="Abogado penalista especializado en delitos sexuales and falsas denuncias en La Plata. Atención 24 horas." />
+        <meta property="og:description" content="Abogado penalista especializado en delitos sexuales y falsas denuncias en La Plata. Atención 24 horas." />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://www.estudiofarinabalbi.com/image.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Abogado Penalista en La Plata | Dr. Julian Farina Balbi" />
+        <meta name="twitter:description" content="Especialista en delitos sexuales y falsas denuncias. Atención 24 horas." />
+        <meta name="twitter:image" content="https://www.estudiofarinabalbi.com/image.png" />
       </Helmet>
       <div className="App">
         <Portada />

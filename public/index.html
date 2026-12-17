@@ -9,30 +9,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#000000" />
 
-  <!-- SEO Meta Tags -->
-  <meta name="description"
+  <!-- SEO Meta Tags (valores por defecto; React Helmet los reemplaza por ruta) -->
+  <meta name="description" data-rh="true"
     content="Dr. Julian Farina Balbi - Abogado penalista en La Plata especializado en delitos sexuales, falsas denuncias y derecho penal. Urgencias 24hs ☎ +54 9221 561-9155" />
 
   <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="Abogado Penalista en La Plata | Dr. Julian Farina Balbi" />
-  <meta property="og:description"
+  <meta property="og:title" data-rh="true" content="Abogado Penalista en La Plata | Dr. Julian Farina Balbi" />
+  <meta property="og:description" data-rh="true"
     content="Abogado penalista especializado en delitos sexuales y falsas denuncias en La Plata. Atención 24 horas." />
-  <meta property="og:image" content="https://www.estudiofarinabalbi.com/image.png" />
-  <meta property="og:url" content="https://www.estudiofarinabalbi.com/" />
-  <meta property="og:type" content="website" />
+  <meta property="og:image" data-rh="true" content="https://www.estudiofarinabalbi.com/image.png" />
+  <meta property="og:url" data-rh="true" content="https://www.estudiofarinabalbi.com/" />
+  <meta property="og:type" data-rh="true" content="website" />
   <meta property="og:site_name" content="Estudio Jurídico Fariña Balbi" />
+  <meta property="og:locale" content="es_AR" />
 
   <!-- Twitter Card Meta Tags -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Abogado Penalista en La Plata | Dr. Julian Farina Balbi" />
-  <meta name="twitter:description" content="Especialista en delitos sexuales y falsas denuncias. Atención 24 horas." />
-  <meta name="twitter:image" content="https://www.estudiofarinabalbi.com/image.png" />
+  <meta name="twitter:card" data-rh="true" content="summary_large_image" />
+  <meta name="twitter:title" data-rh="true" content="Abogado Penalista en La Plata | Dr. Julian Farina Balbi" />
+  <meta name="twitter:description" data-rh="true" content="Especialista en delitos sexuales y falsas denuncias. Atención 24 horas." />
+  <meta name="twitter:image" data-rh="true" content="https://www.estudiofarinabalbi.com/image.png" />
   <meta name="twitter:site" content="@drfarinabalbi" />
 
   <!-- Additional SEO Meta Tags -->
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Julian Farina Balbi" />
-  <link rel="canonical" href="https://www.estudiofarinabalbi.com/" />
+  <link rel="canonical" data-rh="true" href="https://www.estudiofarinabalbi.com/" />
 
   <!-- DNS Prefetch and Preconnect for Performance -->
   <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
@@ -42,14 +43,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
   <!-- Preload for fonts (to improve performance) -->
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Sedan+SC&display=swap" as="style" />
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Overpass:wght@400;600;700;800&family=Sedan+SC&display=swap" as="style" />
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css" as="style" />
   <link rel="preload" as="image" href="%PUBLIC_URL%/image.png" />
 
   <!-- CSS and Scripts -->
-  <link rel="stylesheet" href="%PUBLIC_URL%/image.png" />
   <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-  <link href="https://fonts.googleapis.com/css2?family=Sedan+SC&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Overpass:wght@400;600;700;800&family=Sedan+SC&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css"
     href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css" />
   <script src="https://kit.fontawesome.com/dfb3ba8b0a.js" crossorigin="anonymous"></script>

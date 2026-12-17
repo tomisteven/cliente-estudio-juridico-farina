@@ -32,7 +32,7 @@ const Footer = () => {
                         <ul className="footer-list">
                             <li><a href="#inicio">Inicio</a></li>
                             <li><a href="#acercade">Presentación</a></li>
-                            <li><a href="#estudio">El Estudio</a></li>
+                            <li><a href="/vista-inicial">Vista Inicial 2026</a></li>
                             <li><a href="#reseñas">Reseñas</a></li>
                         </ul>
                     </div>
